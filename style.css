@@ -1,0 +1,18 @@
+
+body {
+    background-color: #e63c3c;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    cursor: pointer;
+    padding: 20px;
+    border: 2px dashed #444;
+    border-radius: 10px;
+}
