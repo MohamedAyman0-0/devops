@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nogoum Tech - IT Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h2>Nogoum Tech</h2>
+            <ul>
+                <li class="active">لوحة التحكم</li>
+                <li>السيرفرات</li>
+                <li>إدارة الـ GPOs</li>
+                <li>الإعدادات</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>نظام مراقبة البنية التحتية (Infrastructure Monitor)</h1>
+                <div class="status-indicator">الحالة العامة: <span id="overall-status" class="status-online">ممتازة</span></div>
+            </header>
+
+            <section class="cards-grid">
+                <div class="card">
+                    <h3>Server DC01 (Primary)</h3>
+                    <p class="ip">192.168.10.10</p>
+                    <div class="metric">الـ CPU: <span id="dc01-cpu">24%</span></div>
+                    <span class="badge online">Active DC</span>
+                </div>
+                <div class="card">
+                    <h3>Server DC02 (ADC)</h3>
+                    <p class="ip">192.168.10.11</p>
+                    <div class="metric">الـ CPU: <span id="dc02-cpu">18%</span></div>
+                    <span class="badge online">Replication OK</span>
+                </div>
+                <div class="card">
+                    <h3>DHCP Scope Pool</h3>
+                    <p class="ip">192.168.10.50 - .200</p>
+                    <div class="metric">الأيبيهات المستهلكة: <span>42/150</span></div>
+                    <span class="badge warning">Failover Ready</span>
+                </div>
+            </section>
+
+            <section class="services-section">
+                <h2>إدارة الخدمات (Core Services)</h2>
+                <div class="service-row">
+                    <span>Active Directory Domain Services (AD DS)</span>
+                    <button class="btn btn-restart" onclick="restartService('Active Directory')">Restart</button>
+                </div>
+                <div class="service-row">
+                    <span>Print Spooler Service</span>
+                    <button class="btn btn-restart" onclick="restartService('Print Spooler')">Restart</button>
+                </div>
+                <div class="service-row">
+                    <span>DNS Server Service</span>
+                    <button class="btn btn-restart" onclick="restartService('DNS Server')">Restart</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script href="script.js"></script>
+</body>
+</html>
